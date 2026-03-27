@@ -1,0 +1,160 @@
+{
+  "tasks": [
+    {
+      "id": "daily_stock_check",
+      "title": "📊 每日股票检查",
+      "description": "每日检查股票持仓和市场行情，生成简报。\n\n**检查内容：**\n- 持仓股票涨跌\n- 重要市场新闻\n- 是否需要调整\n\n**完成后：** 在记忆文件中记录关键变动",
+      "status": "permanent",
+      "project": "finance",
+      "tags": ["股票", "每日"],
+      "subtasks": [
+        { "id": "sub_001", "title": "检查持仓股票行情", "done": false },
+        { "id": "sub_002", "title": "查看重要市场新闻", "done": false },
+        { "id": "sub_003", "title": "生成简报并记录", "done": false }
+      ],
+      "priority": "medium",
+      "comments": [],
+      "createdAt": "2026-03-27T00:00:00Z"
+    },
+    {
+      "id": "daily_message_check",
+      "title": "📧 消息检查",
+      "description": "检查是否有未读的重要消息，及时提醒。\n\n**检查范围：**\n- 飞书未读消息\n- 邮件重要事项\n- 其他平台通知",
+      "status": "permanent",
+      "project": "daily",
+      "tags": ["消息", "每日"],
+      "subtasks": [
+        { "id": "sub_001", "title": "检查飞书未读消息", "done": false },
+        { "id": "sub_002", "title": "检查邮件", "done": false },
+        { "id": "sub_003", "title": "汇总紧急事项", "done": false }
+      ],
+      "priority": "high",
+      "comments": [],
+      "createdAt": "2026-03-27T00:00:01Z"
+    },
+    {
+      "id": "daily_project_review",
+      "title": "📁 项目状态检查",
+      "description": "检查各项目进展和异常。\n\n**检查内容：**\n- 股票项目：回测任务、数据更新\n- 视频项目：新任务、进度\n- 其他进行中的项目",
+      "status": "permanent",
+      "project": "daily",
+      "tags": ["项目", "每日"],
+      "subtasks": [
+        { "id": "sub_001", "title": "检查股票项目状态", "done": false },
+        { "id": "sub_002", "title": "检查视频制作项目", "done": false },
+        { "id": "sub_003", "title": "检查其他项目", "done": false }
+      ],
+      "priority": "medium",
+      "comments": [],
+      "createdAt": "2026-03-27T00:00:02Z"
+    },
+    {
+      "id": "memory_maintenance",
+      "title": "🧠 记忆维护",
+      "description": "每周回顾记忆文件，提炼长期记忆。\n\n**操作：**\n- 翻看近期 memory/*.md 文件\n- 提炼重要信息到 MEMORY.md\n- 清理过期信息",
+      "status": "permanent",
+      "project": "daily",
+      "tags": ["记忆", "每周"],
+      "subtasks": [
+        { "id": "sub_001", "title": "阅读近期每日记忆", "done": false },
+        { "id": "sub_002", "title": "提炼到长期记忆", "done": false },
+        { "id": "sub_003", "title": "清理过期信息", "done": false }
+      ],
+      "priority": "low",
+      "comments": [],
+      "createdAt": "2026-03-27T00:00:03Z"
+    },
+    {
+      "id": "task_example",
+      "title": "🗑️ 示例任务 - 可删除",
+      "description": "这是一个示例任务，配置完成后可以删除。",
+      "status": "backlog",
+      "project": "default",
+      "tags": ["example"],
+      "subtasks": [],
+      "priority": "low",
+      "comments": [],
+      "createdAt": "2026-03-27T00:00:04Z"
+    }
+  ],
+  "templates": [
+    {
+      "id": "tpl_feature_dev",
+      "title": "🔧 新功能开发",
+      "description": "开发一个新功能的标准流程",
+      "project": "devops",
+      "tags": ["开发", "模板"],
+      "subtasks": [
+        { "id": "sub_001", "title": "需求分析：明确功能目标和约束", "done": false },
+        { "id": "sub_002", "title": "技术方案设计", "done": false },
+        { "id": "sub_003", "title": "编写代码实现", "done": false },
+        { "id": "sub_004", "title": "测试验证", "done": false },
+        { "id": "sub_005", "title": "文档更新", "done": false },
+        { "id": "sub_006", "title": "部署上线", "done": false }
+      ],
+      "priority": "medium"
+    },
+    {
+      "id": "tpl_content_create",
+      "title": "🎬 内容创作",
+      "description": "制作视频/文章内容的标准流程",
+      "project": "design",
+      "tags": ["内容", "模板"],
+      "subtasks": [
+        { "id": "sub_001", "title": "选题策划", "done": false },
+        { "id": "sub_002", "title": "素材收集/脚本撰写", "done": false },
+        { "id": "sub_003", "title": "制作/剪辑", "done": false },
+        { "id": "sub_004", "title": "审核修改", "done": false },
+        { "id": "sub_005", "title": "发布推广", "done": false }
+      ],
+      "priority": "medium"
+    },
+    {
+      "id": "tpl_debug_fix",
+      "title": "🐛 问题排查",
+      "description": "排查和修复问题的标准流程",
+      "project": "devops",
+      "tags": ["排查", "模板"],
+      "subtasks": [
+        { "id": "sub_001", "title": "复现问题，确认现象", "done": false },
+        { "id": "sub_002", "title": "收集日志和错误信息", "done": false },
+        { "id": "sub_003", "title": "定位根因", "done": false },
+        { "id": "sub_004", "title": "制定修复方案", "done": false },
+        { "id": "sub_005", "title": "实施修复", "done": false },
+        { "id": "sub_006", "title": "验证修复效果", "done": false }
+      ],
+      "priority": "high"
+    },
+    {
+      "id": "tpl_weekly_plan",
+      "title": "📅 周计划",
+      "description": "每周规划和复盘",
+      "project": "personal",
+      "tags": ["计划", "模板"],
+      "subtasks": [
+        { "id": "sub_001", "title": "回顾上周完成情况", "done": false },
+        { "id": "sub_002", "title": "列出本周重点目标（3-5个）", "done": false },
+        { "id": "sub_003", "title": "分解为每日任务", "done": false },
+        { "id": "sub_004", "title": "检查资源和依赖", "done": false },
+        { "id": "sub_005", "title": "开始执行", "done": false }
+      ],
+      "priority": "medium"
+    }
+  ],
+  "projects": [
+    { "id": "guides", "name": "Guides", "color": "#10b981", "icon": "📚" },
+    { "id": "default", "name": "我的项目", "color": "#3b82f6", "icon": "📁" },
+    { "id": "daily", "name": "每日任务", "color": "#f59e0b", "icon": "☀️" },
+    { "id": "finance", "name": "股票投资", "color": "#ef4444", "icon": "📊" },
+    { "id": "devops", "name": "DevOps", "color": "#8b5cf6", "icon": "🔧" },
+    { "id": "design", "name": "内容创作", "color": "#ec4899", "icon": "🎨" },
+    { "id": "personal", "name": "个人生活", "color": "#06b6d4", "icon": "🏠" }
+  ],
+  "activities": [
+    { "type": "created", "actor": "小智", "task": "每日股票检查", "time": "刚刚" },
+    { "type": "created", "actor": "小智", "task": "消息检查", "time": "刚刚" },
+    { "type": "created", "actor": "小智", "task": "项目状态检查", "time": "刚刚" },
+    { "type": "created", "actor": "小智", "task": "记忆维护", "time": "刚刚" }
+  ],
+  "lastUpdated": "2026-03-27T08:40:00Z"
+}
